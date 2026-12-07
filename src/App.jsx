@@ -14,8 +14,35 @@ const initialExpenses = [
 const categories = ["All", "Food", "Transport", "Bills", "Other"];
 
 function App() {
-  const [expenses, setExpenses] = useState(initialExpenses);
+  const [expenses, setExpenses] = useState(() => {
+  try {
+    const savedExpenses = localStorage.getItem("pocket-expenses");
+
+    if (savedExpenses) {
+      const parsed = JSON.parse(savedExpenses);
+
+      if (Array.isArray(parsed)) {
+        return parsed;
+      }
+    }
+
+    return initialExpenses;
+  } catch {
+    return initialExpenses;
+  }
+});
   const [filter, setFilter] = useState("All");
+
+  useEffect(() => {
+  try {
+    localStorage.setItem(
+      "pocket-expenses",
+      JSON.stringify(expenses)
+    );
+  } catch (error) {
+    console.warn("Unable to save expenses:", error);
+  }
+}, [expenses]);
 
   function addExpense(expense) {
     setExpenses((previous) => [...previous, expense]);
