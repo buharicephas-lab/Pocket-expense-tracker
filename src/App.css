@@ -551,3 +551,40 @@ footer strong {
     font-size: 18px;
   }
 }
+
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.filters label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filters select {
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #f8fafc;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.form-row {
+  display: flex;
+  gap: 14px;
+}
+
+.form-row .form-group {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 380px) {
+  .form-row {
+    flex-direction: column;
+  }
+}

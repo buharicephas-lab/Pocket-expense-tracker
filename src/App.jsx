@@ -154,19 +154,21 @@ function App() {
               </div>
             </div>
 
-            <div className="filters" aria-label="Filter by category">
-              {categories.map((category) => (
-                <button
-                  key={category}
-                  type="button"
-                  className={`filter-btn ${filter === category ? "active" : ""}`}
-                  aria-pressed={filter === category}
-                  onClick={() => setFilter(category)}
-                >
-                  {category}
-                </button>
-              ))}
-            </div>
+            <div className="filters">
+  <label htmlFor="category-filter">Filter by category</label>
+
+  <select
+    id="category-filter"
+    value={filter}
+    onChange={(event) => setFilter(event.target.value)}
+  >
+    {categories.map((category) => (
+      <option key={category} value={category}>
+        {category}
+      </option>
+    ))}
+  </select>
+</div>
 
             <ExpenseList
               expenses={filteredExpenses}
