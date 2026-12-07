@@ -1,9 +1,9 @@
 
 # Pocket Expense Tracker
 
-A responsive expense tracking application built with React as part of the ProTech Rise Academy Week 7 assignment.
+A responsive expense tracking application built with React for the ProTech Rise Academy Week 7 assignment.
 
-The application helps users manage daily expenses, monitor spending, filter transactions by category, and keep track of their total expenses.
+The application helps users manage daily expenses, monitor spending, and filter transactions by category.
 
 ## Live Demo
 
@@ -11,16 +11,15 @@ The application helps users manage daily expenses, monitor spending, filter tran
 
 ## Features
 
-- Add expenses with a title, amount, and category.
-- Delete individual expenses.
-- Filter expenses by Food, Transport, Bills, and Other.
+- Add and delete expenses.
+- Filter expenses by category.
 - Automatically calculate total expenses.
-- Display the number of expenses and highest expense.
-- Visualize spending through a category breakdown.
-- Validate form inputs and display error messages.
-- Save expenses using LocalStorage.
-- Display an empty state when no expenses are available.
-- Responsive layout for mobile, tablet, and desktop screens.
+- Display expense count and highest expense.
+- Visualize spending by category.
+- Form validation and error messages.
+- LocalStorage persistence.
+- Empty state messages.
+- Responsive mobile, tablet, and desktop layouts.
 - Nigerian Naira currency formatting.
 
 ## Technologies Used
@@ -48,26 +47,25 @@ The application helps users manage daily expenses, monitor spending, filter tran
 
 ## Component Structure
 
-- App.jsx — Manages application state and functionality.
+- App.jsx — Manages application state.
 - ExpenseForm.jsx — Handles expense input and validation.
-- ExpenseList.jsx — Displays the filtered expenses.
-- ExpenseItem.jsx — Displays individual expense details.
-- Summary.jsx — Calculates and displays spending statistics.
-
+- ExpenseList.jsx — Displays filtered expenses.
+- ExpenseItem.jsx — Displays individual expenses.
+- Summary.jsx — Displays spending statistics.
 
 ## Screenshots
 
 ### Desktop Dashboard
 
-![Desktop Dashboard](Screenshot/dashboard.png)
+![Desktop Dashboard](Screenshot/Dashboard.png)
 
 ### Filtered Expenses
 
-![Filtered Expenses](Screenshot/filtered.png)
+![Filtered Expenses](Screenshot/Filtered.png)
 
 ### Mobile View
 
-![Mobile View](Screenshot/mobile.png)
+![Mobile View](Screenshot/Mobile%20View.png)
 
 ## Getting Started
 
@@ -97,21 +95,20 @@ npm run dev
 
 ## How to Use
 
-1. Enter an expense title.
-2. Enter a valid expense amount.
-3. Select an expense category.
-4. Click Add Expense.
-5. Use the category dropdown to filter expenses.
-6. Click Delete to remove an expense.
-7. Refresh the page to confirm that expenses are saved.
+1. Enter an expense title and amount.
+2. Select a category.
+3. Click Add Expense.
+4. Use the category dropdown to filter expenses.
+5. Click Delete to remove an expense.
+6. Refresh the page to confirm that expenses persist.
 
 ## Deployment
 
-The application is deployed on Vercel and connected to GitHub for automatic deployments.
+The application is deployed on Vercel with automatic deployments through GitHub.
 
 ## Acknowledgements
 
-- ProTech Rise Academy for the learning opportunity and project requirements.
+- ProTech Rise Academy for the learning opportunity.
 - ChatGPT for development assistance, debugging, responsive design improvements, and documentation support.
 
 ## Author
